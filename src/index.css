@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body,
+  #root {
+    min-height: 100%;
+  }
+
+  body {
+    margin: 0;
+    font-family: 'Archivo', sans-serif;
+    background-color: #000;
+  }
+}
+
+@layer components {
+  .auth-input {
+    @apply w-full rounded-md border border-zinc-700 bg-zinc-900/90 px-4 py-3 text-base text-white outline-none placeholder:text-zinc-400 focus:border-zinc-300;
+  }
+
+  .auth-button {
+    @apply mt-2 w-full rounded-md bg-red-600 px-4 py-3 text-base font-semibold text-white transition hover:bg-red-500 disabled:cursor-not-allowed disabled:opacity-70;
+  }
+}
